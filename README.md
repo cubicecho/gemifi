@@ -73,7 +73,7 @@ Versions come from the commit log ([semantic-release](https://semantic-release.g
 | --- | --- |
 | `fix(builder): ...` | patch (0.1.0 → 0.1.1) |
 | `feat(core): ...` | minor (0.1.0 → 0.2.0) |
-| `feat!: ...`, or a `BREAKING CHANGE:` footer | major |
+| `feat!: ...`, or a `BREAKING CHANGE:` footer | minor before 1.0.0, major after |
 | `docs:`, `chore:`, `ci:`, `refactor:`, `test:` | no release |
 
 A release:
